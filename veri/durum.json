@@ -1,15 +1,15 @@
 {
- "zaman": "2026-12-17T15:10:23.242Z",
+ "zaman": "2026-12-18T15:05:51.668Z",
  "toplam": 48,
- "tamam": 42,
- "uyari": 4,
+ "tamam": 41,
+ "uyari": 5,
  "bozuk": 2,
  "siteler": [
   {
    "u": "https://birtohum.github.io/",
    "ad": "Portfolyo",
    "ne": "Proje kartları görünmeli",
-   "sn": 3.4,
+   "sn": 2.8,
    "sorun": [],
    "uyari": [],
    "taze": {
@@ -34,11 +34,11 @@
    "u": "https://birtohum.github.io/il-kimligi/",
    "ad": "İlin Kimliği: 81 plaka, 81 il",
    "ne": "Arama kutusuna \"muş\" yazınca tek il kalmalı",
-   "sn": 3,
+   "sn": 2.9,
    "sorun": [],
    "uyari": [],
    "taze": {
-    "saat": 64,
+    "saat": 88,
     "sinir": 240,
     "tamam": true,
     "yerel": false,
@@ -50,7 +50,7 @@
    "u": "https://birtohum.github.io/goc-haritasi/",
    "ad": "Memleketten kim gitti?",
    "ne": "İl değiştirince oklar ve liste yenilenmeli",
-   "sn": 3.8,
+   "sn": 3.7,
    "sorun": [],
    "uyari": [],
    "durum": "tamam"
@@ -59,10 +59,9 @@
    "u": "https://birtohum.github.io/adin-kac-yasinda/",
    "ad": "Adın kaç yaşında?",
    "ne": "\"Elif\" yazınca sonuç çıkmalı",
-   "sn": 3,
+   "sn": 3.1,
    "sorun": [],
    "uyari": [],
-   "tekrar": true,
    "durum": "tamam"
   },
   {
@@ -96,7 +95,7 @@
    "u": "https://birtohum.github.io/senin-turkiyen/",
    "ad": "Senin Türkiyen",
    "ne": "Formdan kart çıkmalı, yazılan ad hiçbir isteğe girmemeli",
-   "sn": 4.1,
+   "sn": 3.8,
    "sorun": [],
    "uyari": [],
    "durum": "tamam"
@@ -117,10 +116,10 @@
    "sn": 3,
    "sorun": [],
    "uyari": [
-    "Son zamanlanmış çalışma başarısız (son kayıt 340 saat önce)"
+    "Son zamanlanmış çalışma başarısız (son kayıt 364 saat önce)"
    ],
    "taze": {
-    "saat": 340,
+    "saat": 364,
     "sinir": 960,
     "tamam": false,
     "yerel": false,
@@ -150,7 +149,7 @@
    "u": "https://birtohum.github.io/kelimelerin-kokeni/",
    "ad": "Bu kelimeler nereden geldi?",
    "ne": "Yazılan metnin kökenleri hesaplanmalı",
-   "sn": 3,
+   "sn": 3.1,
    "sorun": [],
    "uyari": [],
    "durum": "tamam"
@@ -159,7 +158,7 @@
    "u": "https://birtohum.github.io/damlanin-yolu/",
    "ad": "Yağmur damlan nereye akar?",
    "ne": "Erzurum'a düşen damla Basra'ya ulaşmalı",
-   "sn": 7.1,
+   "sn": 6.9,
    "sorun": [],
    "uyari": [],
    "durum": "tamam"
@@ -177,7 +176,7 @@
    "u": "https://birtohum.github.io/dogdugum-gun/?t=2020-11-06&il=34",
    "ad": "Doğduğun gün hava nasıldı?",
    "ne": "Bir doğum günü için hava verisi gelmeli",
-   "sn": 5.5,
+   "sn": 6.1,
    "sorun": [],
    "uyari": [],
    "durum": "tamam"
@@ -186,11 +185,11 @@
    "u": "https://birtohum.github.io/gazete-ozeti/",
    "ad": "Gazete Özeti",
    "ne": "O günün maddeleri görünmeli",
-   "sn": 2.5,
+   "sn": 2.4,
    "sorun": [],
    "uyari": [],
    "taze": {
-    "saat": 32,
+    "saat": 56,
     "sinir": 96,
     "tamam": true,
     "yerel": true,
@@ -215,7 +214,7 @@
    "sorun": [],
    "uyari": [],
    "taze": {
-    "saat": 13,
+    "saat": 15,
     "sinir": 50,
     "tamam": true,
     "yerel": false,
@@ -252,11 +251,11 @@
    "u": "https://birtohum.github.io/bu-gece-gokyuzu/",
    "ad": "Bu gece başının üstünden ne geçecek?",
    "ne": "Sayfa açılıyor, hata vermiyor",
-   "sn": 2.4,
+   "sn": 2.3,
    "sorun": [],
    "uyari": [],
    "taze": {
-    "saat": 8,
+    "saat": 1,
     "sinir": 26,
     "tamam": true,
     "yerel": false,
@@ -270,15 +269,17 @@
    "ne": "Sayfa açılıyor, hata vermiyor",
    "sn": 2.4,
    "sorun": [],
-   "uyari": [],
+   "uyari": [
+    "Son zamanlanmış çalışma başarısız (son kayıt 24 saat önce)"
+   ],
    "taze": {
-    "saat": 1,
+    "saat": 24,
     "sinir": 96,
-    "tamam": true,
+    "tamam": false,
     "yerel": false,
-    "not": ""
+    "not": "Son zamanlanmış çalışma başarısız"
    },
-   "durum": "tamam"
+   "durum": "uyari"
   },
   {
    "u": "https://birtohum.github.io/gorsel-iz/",
@@ -293,13 +294,13 @@
    "u": "https://birtohum.github.io/iett-dakiklik/",
    "ad": "Hattın Kaç Dakika Geç",
    "ne": "Sayfa açılıyor, hata vermiyor",
-   "sn": 2.5,
+   "sn": 2.8,
    "sorun": [],
    "uyari": [
-    "Bilgisayar kapalıyken güncellenmiyor (son kayıt 680 saat önce)"
+    "Bilgisayar kapalıyken güncellenmiyor (son kayıt 704 saat önce)"
    ],
    "taze": {
-    "saat": 680,
+    "saat": 704,
     "sinir": 96,
     "tamam": false,
     "yerel": true,
@@ -311,7 +312,7 @@
    "u": "https://birtohum.github.io/istanbul-semalari/",
    "ad": "İstanbul Semaları",
    "ne": "Sayfa açılıyor, hata vermiyor",
-   "sn": 2.3,
+   "sn": 2.2,
    "sorun": [],
    "uyari": [],
    "taze": {
@@ -327,13 +328,13 @@
    "u": "https://birtohum.github.io/kac-sigara/",
    "ad": "Kaç Sigara?",
    "ne": "Sayfa açılıyor, hata vermiyor",
-   "sn": 2.4,
+   "sn": 2.7,
    "sorun": [],
    "uyari": [
-    "Bilgisayar kapalıyken güncellenmiyor (son kayıt 326 saat önce)"
+    "Bilgisayar kapalıyken güncellenmiyor (son kayıt 350 saat önce)"
    ],
    "taze": {
-    "saat": 326,
+    "saat": 350,
     "sinir": 96,
     "tamam": false,
     "yerel": true,
@@ -345,7 +346,7 @@
    "u": "https://birtohum.github.io/kaynas/",
    "ad": "Kaynaş: Yaşıtlarınla tanış",
    "ne": "Sayfa açılıyor, hata vermiyor",
-   "sn": 3.8,
+   "sn": 3.9,
    "sorun": [],
    "uyari": [],
    "durum": "tamam"
@@ -363,11 +364,11 @@
    "u": "https://birtohum.github.io/masaustu-ekran/",
    "ad": "Masaüstü ekranı",
    "ne": "Sayfa açılıyor, hata vermiyor",
-   "sn": 2.6,
+   "sn": 2.5,
    "sorun": [],
    "uyari": [],
    "taze": {
-    "saat": 4,
+    "saat": 5,
     "sinir": 26,
     "tamam": true,
     "yerel": false,
@@ -388,7 +389,7 @@
    "u": "https://birtohum.github.io/mevzuat-haritasi/",
    "ad": "Mevzuat Haritası",
    "ne": "Sayfa açılıyor, hata vermiyor",
-   "sn": 2.5,
+   "sn": 3.3,
    "sorun": [],
    "uyari": [],
    "durum": "tamam"
@@ -406,11 +407,11 @@
    "u": "https://birtohum.github.io/orman-yanginlari-uzaydan/",
    "ad": "Orman yangınları uzaydan",
    "ne": "Sayfa açılıyor, hata vermiyor",
-   "sn": 2.5,
+   "sn": 2.9,
    "sorun": [],
    "uyari": [],
    "taze": {
-    "saat": 3,
+    "saat": 4,
     "sinir": 96,
     "tamam": true,
     "yerel": false,
@@ -422,7 +423,7 @@
    "u": "https://birtohum.github.io/sepet-enflasyonu/",
    "ad": "Sepet Enflasyonu",
    "ne": "Sayfa açılıyor, hata vermiyor",
-   "sn": 2.5,
+   "sn": 2.4,
    "sorun": [],
    "uyari": [],
    "taze": {
@@ -447,7 +448,7 @@
    "u": "https://birtohum.github.io/tohum/",
    "ad": "Tohum",
    "ne": "Sayfa açılıyor, hata vermiyor",
-   "sn": 2.9,
+   "sn": 2.7,
    "sorun": [],
    "uyari": [],
    "durum": "tamam"
@@ -456,17 +457,17 @@
    "u": "https://birtohum.github.io/turk-dizileri-dunyada/",
    "ad": "Türk dizileri dünyada",
    "ne": "Sayfa açılıyor, hata vermiyor",
-   "sn": 3.2,
+   "sn": 2.2,
    "sorun": [],
    "uyari": [
-    "Son zamanlanmış çalışma başarısız (son kayıt 944 saat önce)"
+    "Güncelleme gecikti (son kayıt 968 saat önce)"
    ],
    "taze": {
-    "saat": 944,
+    "saat": 968,
     "sinir": 960,
     "tamam": false,
     "yerel": false,
-    "not": "Son zamanlanmış çalışma başarısız"
+    "not": "Güncelleme gecikti"
    },
    "durum": "uyari"
   },
@@ -474,7 +475,7 @@
    "u": "https://birtohum.github.io/turkiye-geceleri/",
    "ad": "Türkiye geceleri",
    "ne": "Sayfa açılıyor, hata vermiyor",
-   "sn": 2.5,
+   "sn": 2.6,
    "sorun": [],
    "uyari": [],
    "durum": "tamam"
@@ -499,11 +500,11 @@
    "u": "https://birtohum.github.io/turkiye-sallandi/",
    "ad": "Türkiye Sallandı",
    "ne": "Sayfa açılıyor, hata vermiyor",
-   "sn": 2.5,
+   "sn": 2.4,
    "sorun": [],
    "uyari": [],
    "taze": {
-    "saat": 2,
+    "saat": 6,
     "sinir": 12,
     "tamam": true,
     "yerel": false,
@@ -515,7 +516,7 @@
    "u": "https://birtohum.github.io/yapay-yasam/",
    "ad": "Yapay Yaşam: doğal seçilim simülasyonu",
    "ne": "Sayfa açılıyor, hata vermiyor",
-   "sn": 2.4,
+   "sn": 2.5,
    "sorun": [],
    "uyari": [],
    "durum": "tamam"
@@ -524,7 +525,7 @@
    "u": "https://birtohum.github.io/bizim-masa/",
    "ad": "Bizim Masa",
    "ne": "Karşılama ekranı açılmalı",
-   "sn": 3.1,
+   "sn": 3.2,
    "sorun": [],
    "uyari": [],
    "durum": "tamam"
@@ -533,7 +534,7 @@
    "u": "https://birtohum.github.io/zabita/",
    "ad": "Zabıta Geliyor!",
    "ne": "Oyun tuvali yüklenmeli (oynanışı denenmiyor)",
-   "sn": 42.6,
+   "sn": 28.7,
    "sorun": [],
    "uyari": [],
    "durum": "tamam"
@@ -542,7 +543,7 @@
    "u": "https://51-20-66-93.sslip.io/",
    "ad": "Yorum Yanıtlayıcı",
    "ne": "Sayfa açılıyor, hata vermiyor",
-   "sn": 54.8,
+   "sn": 56.3,
    "sorun": [
     "Yüklenemedi: https://51-20-66-93.sslip.io/",
     "net::ERR_CONNECTION_TIMED_OUT at https://51-20-66-93.sslip.io/"
@@ -568,7 +569,7 @@
    "u": "https://seslendir.site/",
    "ad": "Seslendir",
    "ne": "Sayfa açılıyor, hata vermiyor",
-   "sn": 7.4,
+   "sn": 6.3,
    "sorun": [],
    "uyari": [],
    "durum": "tamam"
